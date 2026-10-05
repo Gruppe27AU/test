@@ -1,0 +1,4 @@
+Resultater
+=======
+
+Alt gik godt.
