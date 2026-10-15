@@ -1,1 +1,1 @@
-Testing synchonization with new structure
+Testing synchonization with new structure, with new changes. 
