@@ -1,4 +1,0 @@
-Resultater
-=======
-
-Alt gik godt.
