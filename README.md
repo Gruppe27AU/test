@@ -1,3 +1,3 @@
 # R1
 
-Acceptance test repository, branch main.
+Acceptance test repository, branch acceptance.
