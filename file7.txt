@@ -1,3 +1,0 @@
-This is file 7.
-Line 2 of file 7.
-Line 3 of file 7.
