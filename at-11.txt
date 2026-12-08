@@ -1,1 +1,0 @@
-Read only access should not let updates come to remote.
