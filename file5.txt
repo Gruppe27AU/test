@@ -1,3 +1,5 @@
 This is file 5. Conflict to test force push local again.
 Line 2 of file 5.
 Line 3 of file 5.
+
+Change to this file made after 5 min per default setting. 
